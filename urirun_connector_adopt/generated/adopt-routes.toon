@@ -1,0 +1,6 @@
+# wellmanifest.registry/toon@1 projection=ADOPT_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[4]{id,uri,source_kind,effects}:
+  adopt://host/doctor/query/report,adopt://host/doctor/query/report,connector,read
+  adopt://host/project/query/inspect,adopt://host/project/query/inspect,connector,read
+  adopt://host/project/query/plan,adopt://host/project/query/plan,connector,read
+  adopt://host/projects/query/scan,adopt://host/projects/query/scan,connector,read
